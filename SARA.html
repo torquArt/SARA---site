@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto SARA | Reabilitação de AVCs</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- PALETA ROSA -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#db2777',   /* rosa magenta */
+                        secondary: '#9d174d', /* rosa escuro */
+                        accent: '#f472b6',    /* rosa claro */
+                        dark: '#1f2933'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- HEADER -->
+<header class="fixed w-full bg-white shadow-md z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
+                <i class="fas fa-hand-holding-medical text-white text-xl"></i>
+            </div>
+            <span class="text-xl font-bold text-dark">Projeto <span class="text-primary">SARA</span></span>
+        </div>
+
+        <nav class="hidden md:flex space-x-8">
+            <button onclick="scrollToSection('home')" class="hover:text-primary">Início</button>
+            <button onclick="scrollToSection('about')" class="hover:text-primary">Sobre</button>
+            <button onclick="scrollToSection('research')" class="hover:text-primary">Pesquisa</button>
+            <button onclick="scrollToSection('team')" class="hover:text-primary">Equipe</button>
+            <button onclick="scrollToSection('contact')" class="hover:text-primary">Contato</button>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="pt-28 pb-20 bg-gradient-to-br from-pink-50 to-rose-100">
+    <div class="container mx-auto px-4 text-center fade-in">
+        <h1 class="text-4xl md:text-5xl font-bold text-dark mb-6">
+            Sistema Auxiliar de Reabilitação de <span class="text-primary">AVCs</span>
+        </h1>
+        <p class="max-w-3xl mx-auto text-lg text-gray-600 mb-8">
+            Desenvolvimento de sensores ópticos de flexão integrados a uma luva inteligente para auxílio
+            na reabilitação motora de pacientes acometidos por Acidente Vascular Cerebral (AVC).
+        </p>
+        <button onclick="scrollToSection('about')" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-secondary transition">
+            Conheça o Projeto
+        </button>
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="about" class="py-20 bg-white">
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-10 items-center fade-in">
+
+        <div>
+            <h2 class="text-3xl font-bold text-dark mb-4">Sobre o Projeto</h2>
+            <p class="text-gray-600 mb-4">
+                O <strong>Projeto SARA</strong> (Sistema Auxiliar de Reabilitação de AVCs) é um
+                projeto desenvolvido no <strong>Instituto Federal da Paraíba (IFPB)</strong>,
+                por meio do <strong>Grupo de Robótica Educacional Livre (GREL)</strong>.
+            </p>
+            <p class="text-gray-600 mb-4">
+                A pesquisa conta com apoio financeiro do <strong>CNPq</strong>, através do programa
+                de bolsas de iniciação científica para o ensino médio.
+            </p>
+            <p class="text-gray-600">
+                O objetivo é auxiliar processos fisioterapêuticos por meio do estímulo motor,
+                promovendo a replicação de movimentos de uma mão saudável em uma mão afetada pelo AVC.
+            </p>
+        </div>
+
+        <div class="bg-pink-50 p-8 rounded-xl shadow">
+            <h3 class="text-xl font-semibold mb-4 text-primary">Principais Características</h3>
+            <ul class="space-y-3 text-gray-700">
+                <li><i class="fas fa-check-circle text-primary mr-2"></i> Sensor resistivo de flexão óptico</li>
+                <li><i class="fas fa-check-circle text-primary mr-2"></i> Integração em luva inteligente</li>
+                <li><i class="fas fa-check-circle text-primary mr-2"></i> Baixo custo de produção</li>
+                <li><i class="fas fa-check-circle text-primary mr-2"></i> Aplicação direta na fisioterapia</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- PESQUISA -->
+<section id="research" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4 text-center fade-in">
+        <h2 class="text-3xl font-bold text-dark mb-6">Detalhes da Pesquisa</h2>
+
+        <div class="grid md:grid-cols-3 gap-8 mt-10">
+
+            <div class="bg-white p-6 rounded-xl shadow">
+                <i class="fas fa-lightbulb text-primary text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg mb-2">Princípio de Funcionamento</h3>
+                <p class="text-gray-600 text-sm">
+                    O sensor opera a partir da variação da luz incidente sobre um fotoresistor,
+                    causada por movimentos de flexão ou deflexão da superfície.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow">
+                <i class="fas fa-hand-paper text-primary text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg mb-2">Aplicação</h3>
+                <p class="text-gray-600 text-sm">
+                    Os movimentos captados na mão saudável são utilizados para estimular,
+                    de forma sincronizada, a mão com rigidez decorrente do AVC.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow">
+                <i class="fas fa-microchip text-primary text-4xl mb-4"></i>
+                <h3 class="font-semibold text-lg mb-2">Inovação</h3>
+                <p class="text-gray-600 text-sm">
+                    Alternativa inovadora aos sensores resistivos comerciais,
+                    utilizando método óptico e reduzindo significativamente o custo.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="team" class="py-20 bg-white">
+    <div class="container mx-auto px-4 text-center fade-in">
+        <h2 class="text-3xl font-bold text-dark mb-12">Equipe do Projeto</h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- 1 -->
+            <div class="bg-gray-100 p-6 rounded-xl">
+                <i class="fas fa-user-graduate text-primary text-4xl mb-4"></i>
+                <h3 class="font-semibold">Kesia Cristiane dos Santos Farias</h3>
+                <p class="text-sm"> Orientadora - Professora</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href="http://lattes.cnpq.br/8193033580542290" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-gray-100 p-6 rounded-xl">
+                <i class="fas fa-user-graduate text-primary text-4xl mb-4"></i>
+                <h3 class="font-semibold">Erik Farias da Silva</h3>
+                <p class="text-sm">Coorientador - Professor</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href="http://lattes.cnpq.br/4324532023024008" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-gray-100 p-6 rounded-xl">
+            <i class="fas fa-user text-primary text-4xl mb-4"></i>                
+            <h3 class="font-semibold">Ellen Nunes Amâncio</h3>
+                <p class="text-sm">Integrante - Graduação</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href=" http://lattes.cnpq.br/2292861658103719" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+            <!-- 4 -->
+            <div class="bg-gray-100 p-6 rounded-xl">
+            <i class="fas fa-user text-primary text-4xl mb-4"></i>                
+            <h3 class="font-semibold">Maria Vitória Rodrigues de Castro Silva</h3>
+                <p class="text-sm">Integrante - Graduação</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href="http://lattes.cnpq.br/8540923417649978" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+            <!-- 5 -->
+            <div class="bg-gray-100 p-6 rounded-xl">
+            <i class="fas fa-user text-primary text-4xl mb-4"></i>                
+            <h3 class="font-semibold">Bruna Carvalho dos Santos</h3>
+                <p class="text-sm">Integrante - Graduação</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href=" http://lattes.cnpq.br/7052403085040978" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+            <!-- 6 -->
+             <div class="bg-gray-100 p-6 rounded-xl">
+            <i class="fas fa-user text-primary text-4xl mb-4"></i>                
+            <h3 class="font-semibold">Ana Clara Araújo Cruz da Silva</h3>
+                <p class="text-sm">Integrante - Ensino Médio</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href=" http://lattes.cnpq.br/3076444462130259" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+            <!-- 7 -->
+            <div class="bg-gray-100 p-6 rounded-xl">
+            <i class="fas fa-user text-primary text-4xl mb-4"></i>                
+            <h3 class="font-semibold">Dandara Eduarda Torquato Fernandes Fonseca da Silva Lima</h3>
+                <p class="text-sm">Integrante - Ensino Médio</p>
+                <p class="text-sm text-gray-600">IFPB • GREL</p>
+
+                <!-- LINK LATTES -->
+                <a href=" http://lattes.cnpq.br/8554236522557896" target="_blank" 
+                    class="inline-flex items-center text-primary hover:text-secondary text-sm font-medium">
+                    <i class="fas fa-graduation-cap mr-2"></i> Currículo Lattes
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contact" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4 text-center fade-in">
+        <h2 class="text-3xl font-bold text-dark mb-6">Repositório e Contato</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">
+            Neste repositório encontram-se os códigos utilizados para calibração e utilização
+            dos sensores desenvolvidos no Projeto SARA.
+        </p>
+    </div>
+</section>
+
+<footer class="bg-dark text-gray-300 py-6 text-center text-sm">
+    © 2026 Projeto SARA • IFPB • CNPq
+</footer>
+
+<script>
+    function scrollToSection(id) {
+        document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
